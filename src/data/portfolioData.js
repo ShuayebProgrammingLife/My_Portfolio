@@ -5,7 +5,7 @@ export const portfolioData = {
     tagline: "Building sleek, responsive, and performance-driven web applications with modern web technologies.",
     heroBio: "Undergraduate student in Computer Science & Engineering (B.Sc. in CSE) at the University of Dhaka passionate about full-stack engineering, React ecosystems, and solving real-world challenges through elegant code.",
     avatarUrl: "/profile.jpg",
-    resumeUrl: "/resume.pdf",
+    resumeUrl: "/Shuayeb_Hossain_Resume.pdf",
     location: "Dhaka, Bangladesh",
     availability: "Open to Internships, Freelance & Full-time Opportunities"
   },
