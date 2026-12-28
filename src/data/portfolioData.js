@@ -88,69 +88,69 @@ export const portfolioData = {
 
   projects: [
     {
-      id: "bazar-dor",
-      title: "Bazar Dor - Daily Commodity & Market Price Tracker",
-      category: "Utility / E-Commerce",
+      id: "rehaat",
+      title: "ReHaat - Secondhand & Resale Marketplace",
+      category: "Full Stack / E-Commerce",
       badge: "Featured",
-      image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&auto=format&fit=crop&q=80",
-      shortDescription: "A real-time web application to track daily market commodity rates and grocery price fluctuations across local markets with price comparison.",
-      fullDescription: "Bazar Dor is an intuitive, localized commodity price tracking platform designed to bring transparency to daily grocery market rates (vegetables, fish, meat, rice, spices) for consumers and traders. It features item categorization, instant search filtering, price change indicators, and a clean, mobile-first responsive layout.",
-      techStack: ["React.js", "Tailwind CSS", "JavaScript (ES6+)", "REST APIs", "Vercel", "Lucide Icons"],
-      liveUrl: "https://bazar-dor-rosy.vercel.app",
-      clientGithub: "https://github.com/ShuayebProgrammingLife/Bazar_Dor",
+      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop&q=80",
+      shortDescription: "A modern peer-to-peer marketplace for buying and selling pre-owned items with category filtering, user listings, and seamless checkout.",
+      fullDescription: "ReHaat is a full-stack resale marketplace designed to connect buyers and sellers of pre-owned goods. It features user authentication, dynamic product listing management, category and price-range filtering, wishlist support, and a clean, responsive shopping experience.",
+      techStack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Firebase Auth"],
+      liveUrl: "https://rehaat-web.vercel.app",
+      clientGithub: "https://github.com/ShuayebProgrammingLife/rehaat-client",
       challenges: [
-        "Structuring dynamic search and filter algorithms that execute quickly on mobile devices with zero UI lag.",
-        "Handling diverse commodity measurement units (kg, piece, liter) and formatting currency values clearly in Bangladeshi Taka (BDT).",
-        "Designing a lightweight, clean UI that remains readable and accessible even on slow mobile data connections."
+        "Designing a smooth multi-step product listing flow with image previews and form validation.",
+        "Managing real-time filter and search state across multiple product categories without unnecessary re-renders.",
+        "Securing user-specific actions like editing or deleting listings with proper authentication checks."
       ],
       futurePlans: [
-        "Add interactive 7-day and 30-day price trend history charts (price rise and fall indicators).",
-        "Implement location-based market filtering (e.g., Karwan Bazar, Mirpur, Mohammadpur, etc.).",
-        "Introduce automated notifications or daily email/SMS price drop alerts for essential items."
+        "Add real-time buyer-seller chat using WebSockets.",
+        "Integrate location-based item discovery and distance filtering.",
+        "Implement an automated seller rating and review system."
       ]
     },
     {
-      id: "fit-web-app",
-      title: "FitWebApp - Interactive Fitness & Workout Tracker",
-      category: "Health & Fitness",
+      id: "pizzahub",
+      title: "PizzaHub - Online Pizza Ordering & Delivery App",
+      category: "Food & Delivery",
       badge: "Web App",
-      image: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=800&auto=format&fit=crop&q=80",
-      shortDescription: "A modern health and fitness web application allowing users to explore customized workout plans, track exercise routines, and monitor wellness goals.",
-      fullDescription: "FitWebApp empowers fitness enthusiasts to discover targeted workout splits (chest, back, legs, cardio), view exercise execution guides with rep counts, calculate body health metrics (BMI/BMR), and log daily physical activities with an intuitive, energetic dark-mode theme.",
-      techStack: ["React.js", "Tailwind CSS", "JavaScript", "Context API", "Vercel", "Responsive UI"],
-      liveUrl: "https://fit-web-app-one.vercel.app",
-      clientGithub: "https://github.com/ShuayebProgrammingLife/FitWebApp",
+      image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&auto=format&fit=crop&q=80",
+      shortDescription: "An interactive food ordering platform featuring customizable pizza sizes, toppings, live cart management, and order tracking.",
+      fullDescription: "PizzaHub delivers a fast, appetizing online ordering experience. Users can browse signature pizzas, customize crust, size, and extra toppings, manage their cart with real-time price updates, and place orders with a streamlined checkout flow.",
+      techStack: ["React.js", "Tailwind CSS", "JavaScript (ES6+)", "Context API", "Vercel", "Lucide Icons"],
+      liveUrl: "https://pizzahub-client-phi.vercel.app",
+      clientGithub: "https://github.com/ShuayebProgrammingLife/pizzahub-client",
       challenges: [
-        "Designing a modular exercise catalog with categorized muscle group filtering and detailed instruction cards.",
-        "Managing user routine state across session reloads while keeping the application responsive on all mobile viewports.",
-        "Ensuring high contrast and accessible typography suitable for users on gym equipment or outdoors."
+        "Handling dynamic price calculations for customized pizza sizes, crusts, and multiple add-on toppings.",
+        "Keeping cart state synchronized across page reloads using persistent storage.",
+        "Creating a mobile-friendly menu layout that showcases food imagery without slowing down page load."
       ],
       futurePlans: [
-        "Integrate a customized calorie & macronutrient nutrition calculator.",
-        "Implement interactive workout countdown timers with audio cues for rest intervals.",
-        "Add user authentication to sync personal workout logs and progress photo logs to the cloud."
+        "Add live order status tracking from kitchen preparation to doorstep delivery.",
+        "Integrate promo code validation and loyalty reward points.",
+        "Build an admin dashboard for managing menu items and incoming orders."
       ]
     },
     {
-      id: "movie-explorer",
-      title: "Movie Explorer - Film Discovery & Ratings Platform",
-      category: "Entertainment / Media",
-      badge: "API Driven",
-      image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=80",
-      shortDescription: "An entertainment portal to discover trending cinema, search movies by genre or actor, view IMDb/TMDB ratings, and watch trailers.",
-      fullDescription: "Movie Explorer connects with real-time movie databases to provide users with up-to-date cinema discoveries. Features debounced live search, dynamic genre tabs (Action, Drama, Sci-Fi, Horror), comprehensive movie details with cast information, ratings, plot overviews, and YouTube trailer embeds.",
-      techStack: ["React.js", "TMDB API", "Tailwind CSS", "JavaScript", "Vercel", "Lucide React"],
-      liveUrl: "https://movieexplorer01.vercel.app",
-      clientGithub: "https://github.com/ShuayebProgrammingLife/Movie_Explorer",
+      id: "givehand",
+      title: "GiveHand - Community Donation & Charity Platform",
+      category: "Social Impact / Full Stack",
+      badge: "Featured",
+      image: "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=800&auto=format&fit=crop&q=80",
+      shortDescription: "A transparent crowdfunding and donation platform connecting donors with verified community causes, relief campaigns, and charities.",
+      fullDescription: "GiveHand empowers individuals and organizations to launch fundraising campaigns and support meaningful causes. It features campaign progress tracking, category filtering, donor contribution history, and a clear, trustworthy interface.",
+      techStack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Firebase Auth"],
+      liveUrl: "https://givehand-flax.vercel.app",
+      clientGithub: "https://github.com/ShuayebProgrammingLife/GiveHand_Client",
       challenges: [
-        "Implementing debounced API search queries to prevent hitting API rate limits during rapid keystroke input.",
-        "Handling asynchronous poster image fallbacks smoothly when certain titles lack promotional artwork.",
-        "Designing an immersive cinematic layout with backdrop gradients that adapt gracefully across desktop and mobile screens."
+        "Calculating and rendering real-time campaign funding progress bars accurately as donations arrive.",
+        "Structuring campaign and donation schemas to maintain transparent, auditable contribution records.",
+        "Ensuring an accessible, empathetic UI that builds trust for first-time donors."
       ],
       futurePlans: [
-        "Add a personal 'Watchlist' and 'Favorites' feature stored in localStorage / user accounts.",
-        "Implement TV Shows and anime series browsing sections with episode guides.",
-        "Introduce an AI-driven 'What to Watch Next' recommendation engine based on user favorites."
+        "Integrate local mobile banking (bKash/Nagad) and Stripe payment gateways.",
+        "Add verified badge workflows and document uploads for campaign organizers.",
+        "Implement automated email receipts and campaign milestone updates for donors."
       ]
     }
   ],

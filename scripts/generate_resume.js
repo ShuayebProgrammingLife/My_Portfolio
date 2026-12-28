@@ -141,36 +141,36 @@ async function generateResume() {
 
   const projects = [
     {
-      title: 'Bazar Dor - Daily Commodity & Market Price Tracker',
-      period: '2024',
-      stack: 'React.js, Tailwind CSS, JavaScript (ES6+), REST APIs, Vercel',
-      links: 'Live: bazar-dor-rosy.vercel.app  |  GitHub: github.com/ShuayebProgrammingLife/Bazar_Dor',
+      title: 'ReHaat - Secondhand & Resale Marketplace',
+      period: '2025',
+      stack: 'React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Firebase Auth',
+      links: 'Live: rehaat-web.vercel.app  |  GitHub: github.com/ShuayebProgrammingLife/rehaat-client',
       bullets: [
-        'Architected a real-time localized commodity price tracking application to monitor daily grocery rates and market fluctuations across Bangladesh.',
-        'Engineered responsive category filtering and instantaneous debounced search for hundreds of daily essential commodities with zero UI latency.',
-        'Structured modular data models to calculate unit conversions and format pricing transparently in Bangladeshi Taka (BDT).',
+        'Architected a full-stack peer-to-peer marketplace for buying and selling pre-owned items with category and price-range filtering.',
+        'Implemented user authentication, product listing management, and wishlist features with a clean responsive UI.',
+        'Secured user-specific actions such as editing and deleting listings with proper authentication checks.',
       ]
     },
     {
-      title: 'FitWebApp - Interactive Fitness & Workout Tracker',
-      period: '2024',
-      stack: 'React.js, Tailwind CSS, Context API, JavaScript, Vercel',
-      links: 'Live: fit-web-app-one.vercel.app  |  GitHub: github.com/ShuayebProgrammingLife/FitWebApp',
+      title: 'PizzaHub - Online Pizza Ordering & Delivery App',
+      period: '2025',
+      stack: 'React.js, Tailwind CSS, JavaScript (ES6+), Context API, Vercel',
+      links: 'Live: pizzahub-client-phi.vercel.app  |  GitHub: github.com/ShuayebProgrammingLife/pizzahub-client',
       bullets: [
-        'Built an intuitive fitness companion platform empowering users to explore targeted workout splits and track exercise routines.',
-        'Implemented persistent state management using React Context API to preserve user routines and active workout milestones across sessions.',
-        'Designed an energetic, high-contrast dark-mode interface ensuring optimal readability on mobile screens during workouts.',
+        'Built an interactive food ordering platform featuring customizable pizza sizes, crusts, and extra toppings.',
+        'Implemented persistent cart state management with real-time price calculations across page reloads.',
+        'Designed a mobile-friendly menu layout showcasing food imagery and a streamlined checkout flow.',
       ]
     },
     {
-      title: 'Movie Explorer - Film Discovery & Ratings Platform',
-      period: '2024',
-      stack: 'React.js, TMDB API, Tailwind CSS, JavaScript, Vercel',
-      links: 'Live: movieexplorer01.vercel.app  |  GitHub: github.com/ShuayebProgrammingLife/Movie_Explorer',
+      title: 'GiveHand - Community Donation & Charity Platform',
+      period: '2025',
+      stack: 'React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Firebase Auth',
+      links: 'Live: givehand-flax.vercel.app  |  GitHub: github.com/ShuayebProgrammingLife/GiveHand_Client',
       bullets: [
-        'Engineered a dynamic cinema discovery web app integrating real-time entertainment APIs for movie ratings, trailers, and cast details.',
-        'Implemented debounced search queries and category tabs (Action, Drama, Sci-Fi) to minimize API overhead and prevent rate limiting.',
-        'Integrated YouTube trailer modal playback and responsive image backdrops with automated image fallback handling.',
+        'Engineered a transparent crowdfunding and donation platform connecting donors with verified community causes.',
+        'Implemented real-time campaign funding progress bars and auditable contribution records.',
+        'Designed an accessible, trustworthy interface to streamline campaign discovery and donor participation.',
       ]
     }
   ];
